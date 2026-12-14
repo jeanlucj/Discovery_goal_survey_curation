@@ -1,4 +1,4 @@
-# Discover_goal_survey_curation
+# Discovery_goal_survey_curation
 
 Curation of the USDA-ARS **Specific Objectives Discovery Goals** survey.
 
@@ -51,7 +51,7 @@ verbatim answers, so they are kept locally only (see the bottom of this file).
   `igraph`, `ggraph` and `tidygraph`, and installs them if they are missing.
 - Python 3 (standard library only) for the optional triage tool.
 
-Open `Discover_goal_survey_curation.Rproj` in RStudio, or run the scripts from
+Open `Discovery_goal_survey_curation.Rproj` in RStudio, or run the scripts from
 the repo root.  Paths are resolved with `here::here()`, so the working
 directory must be the repo root either way.
 
