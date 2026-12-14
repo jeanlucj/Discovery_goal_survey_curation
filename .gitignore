@@ -1,0 +1,26 @@
+# R and RStudio
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+.Rapp.history
+Rplots.pdf
+.DS_Store
+__pycache__/
+
+# Everything the curation writes.  All of it is derived from data/, so it is
+# rebuilt by re-running the scripts and is never committed.
+output/*
+!output/.gitkeep
+
+# Survey responses and the hand decisions taken on them.  Real responses carry
+# respondents' names and e-mail addresses, so they stay off GitHub.  Only the
+# format examples in data/example/ are tracked.
+data/*
+!data/example/
+!data/README.md
+
+# The wheat survey's own hand curation: copies of the scripts carrying real
+# respondents' addresses, names and verbatim Discovery Goals.  Kept here so the
+# wheat curation stays runnable and reproducible, but never committed.
+code/wheat/
